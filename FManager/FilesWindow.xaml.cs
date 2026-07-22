@@ -26,7 +26,7 @@ namespace FManager
             InitializeComponent();
 
             _files = files;
-            UpdateUI();
+            //UpdateUI();
         }
 
         private void delete(object sender, MouseButtonEventArgs e)
@@ -36,15 +36,15 @@ namespace FManager
 
             string path = (string)sender1.ToolTip;
             _files.Remove(path);
-            UpdateUI();
+            //UpdateUI();
 
         }
 
-        private void UpdateUI()
-        {
-            Drawer drawer = new Drawer();
-            drawer.Draw(_files.Count, SP1, _files, delete);
+        //private void UpdateUI()
+        //{
+        //    Drawer drawer = new Drawer();
+        //    drawer.Draw(_files.Count, SP1, _files, delete);
 
-        }
+        //}
     }
 }
